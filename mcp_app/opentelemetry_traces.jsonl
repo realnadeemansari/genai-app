@@ -1,0 +1,252 @@
+{
+    "resource_metrics": [
+        {
+            "resource": {
+                "attributes": {
+                    "telemetry.sdk.language": "python",
+                    "telemetry.sdk.name": "opentelemetry",
+                    "telemetry.sdk.version": "1.42.1",
+                    "service.name": "mcp-policy-agent",
+                    "service.version": "1.0.0",
+                    "deployment.environment": "development"
+                },
+                "schema_url": ""
+            },
+            "scope_metrics": [
+                {
+                    "scope": {
+                        "name": "mcp-policy-agent",
+                        "version": "",
+                        "schema_url": "",
+                        "attributes": null
+                    },
+                    "metrics": [
+                        {
+                            "name": "mcp.tool.calls",
+                            "description": "Total MCP tool calls",
+                            "unit": "",
+                            "data": {
+                                "data_points": [
+                                    {
+                                        "attributes": {
+                                            "tool_name": "search_policies"
+                                        },
+                                        "start_time_unix_nano": 1793545282542555000,
+                                        "time_unix_nano": 1793547241634813000,
+                                        "value": 3,
+                                        "exemplars": [
+                                            {
+                                                "filtered_attributes": {},
+                                                "value": 1,
+                                                "time_unix_nano": 1793547239115777000,
+                                                "span_id": 6987616307124179842,
+                                                "trace_id": 117225013368932555945475178206681236372
+                                            }
+                                        ]
+                                    }
+                                ],
+                                "aggregation_temporality": 2,
+                                "is_monotonic": true
+                            }
+                        },
+                        {
+                            "name": "mcp.tool.duration",
+                            "description": "MCP tool execution duration",
+                            "unit": "s",
+                            "data": {
+                                "data_points": [
+                                    {
+                                        "attributes": {
+                                            "tool_name": "search_policies"
+                                        },
+                                        "start_time_unix_nano": 1793545282776111000,
+                                        "time_unix_nano": 1793547241634813000,
+                                        "count": 3,
+                                        "sum": 0.3114422499202192,
+                                        "bucket_counts": [
+                                            0,
+                                            3,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0
+                                        ],
+                                        "explicit_bounds": [
+                                            0.0,
+                                            5.0,
+                                            10.0,
+                                            25.0,
+                                            50.0,
+                                            75.0,
+                                            100.0,
+                                            250.0,
+                                            500.0,
+                                            750.0,
+                                            1000.0,
+                                            2500.0,
+                                            5000.0,
+                                            7500.0,
+                                            10000.0
+                                        ],
+                                        "min": 0.031336916610598564,
+                                        "max": 0.2360388753004372,
+                                        "exemplars": [
+                                            {
+                                                "filtered_attributes": {},
+                                                "value": 0.031336916610598564,
+                                                "time_unix_nano": 1793547239146807000,
+                                                "span_id": 6987616307124179842,
+                                                "trace_id": 117225013368932555945475178206681236372
+                                            }
+                                        ]
+                                    }
+                                ],
+                                "aggregation_temporality": 2
+                            }
+                        }
+                    ],
+                    "schema_url": ""
+                }
+            ],
+            "schema_url": ""
+        }
+    ]
+}
+{
+    "name": "MCP send server/discover",
+    "context": {
+        "trace_id": "0xd38c41abd144c9bc6bb4e48c9326e3e3",
+        "span_id": "0x843be990a7d2fe2c",
+        "trace_state": "[]"
+    },
+    "kind": "SpanKind.CLIENT",
+    "parent_id": null,
+    "start_time": "2026-11-01T15:33:58.502865Z",
+    "end_time": "2026-11-01T15:33:59.112488Z",
+    "status": {
+        "status_code": "UNSET"
+    },
+    "attributes": {
+        "mcp.method.name": "server/discover",
+        "jsonrpc.request.id": "1"
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+        "attributes": {
+            "telemetry.sdk.language": "python",
+            "telemetry.sdk.name": "opentelemetry",
+            "telemetry.sdk.version": "1.42.1",
+            "service.name": "mcp-policy-agent",
+            "service.version": "1.0.0",
+            "deployment.environment": "development"
+        },
+        "schema_url": ""
+    }
+}
+{
+    "name": "MCP send tools/call search_policies",
+    "context": {
+        "trace_id": "0x5830b762927a7d703d6188e127420394",
+        "span_id": "0xde307827557d4bd8",
+        "trace_state": "[]"
+    },
+    "kind": "SpanKind.CLIENT",
+    "parent_id": "0x60f9000264dd1382",
+    "start_time": "2026-11-01T15:33:59.122051Z",
+    "end_time": "2026-11-01T15:33:59.125275Z",
+    "status": {
+        "status_code": "UNSET"
+    },
+    "attributes": {
+        "mcp.method.name": "tools/call",
+        "jsonrpc.request.id": "2"
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+        "attributes": {
+            "telemetry.sdk.language": "python",
+            "telemetry.sdk.name": "opentelemetry",
+            "telemetry.sdk.version": "1.42.1",
+            "service.name": "mcp-policy-agent",
+            "service.version": "1.0.0",
+            "deployment.environment": "development"
+        },
+        "schema_url": ""
+    }
+}
+{
+    "name": "MCP send tools/list",
+    "context": {
+        "trace_id": "0x5830b762927a7d703d6188e127420394",
+        "span_id": "0xd958b4d4a36bce32",
+        "trace_state": "[]"
+    },
+    "kind": "SpanKind.CLIENT",
+    "parent_id": "0x60f9000264dd1382",
+    "start_time": "2026-11-01T15:33:59.130361Z",
+    "end_time": "2026-11-01T15:33:59.132011Z",
+    "status": {
+        "status_code": "UNSET"
+    },
+    "attributes": {
+        "mcp.method.name": "tools/list",
+        "jsonrpc.request.id": "3"
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+        "attributes": {
+            "telemetry.sdk.language": "python",
+            "telemetry.sdk.name": "opentelemetry",
+            "telemetry.sdk.version": "1.42.1",
+            "service.name": "mcp-policy-agent",
+            "service.version": "1.0.0",
+            "deployment.environment": "development"
+        },
+        "schema_url": ""
+    }
+}
+{
+    "name": "mcp.tool.search_policies",
+    "context": {
+        "trace_id": "0x5830b762927a7d703d6188e127420394",
+        "span_id": "0x60f9000264dd1382",
+        "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": null,
+    "start_time": "2026-11-01T15:33:59.115240Z",
+    "end_time": "2026-11-01T15:33:59.147308Z",
+    "status": {
+        "status_code": "UNSET"
+    },
+    "attributes": {
+        "mcp.tool.name": "search_policies",
+        "mcp.tool.success": true
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+        "attributes": {
+            "telemetry.sdk.language": "python",
+            "telemetry.sdk.name": "opentelemetry",
+            "telemetry.sdk.version": "1.42.1",
+            "service.name": "mcp-policy-agent",
+            "service.version": "1.0.0",
+            "deployment.environment": "development"
+        },
+        "schema_url": ""
+    }
+}
