@@ -1,0 +1,3 @@
+{"timestamp": "2026-10-25T10:37:35.090223+00:00", "request_id": "test-denied-001", "user_id": "user-101", "role": "support", "tool": "issue_refund", "outcome": "denied", "reason": "insufficient_permissions"}
+{"timestamp": "2026-10-25T10:37:35.093158+00:00", "request_id": "test-success-001", "user_id": "user-202", "role": "refund_manager", "tool": "issue_refund", "outcome": "rejected", "reason": "invalid_arguments"}
+{"timestamp": "2026-10-25T10:37:35.093563+00:00", "request_id": "test-success-001", "user_id": "user-202", "role": "refund_manager", "tool": "issue_refund", "outcome": "success", "reason": null}
